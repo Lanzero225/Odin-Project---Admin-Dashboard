@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="left-container">
+        <div id="logo-container">
+            <img src="assets/odin-lined.png" alt="Logo" id="logo-image">
+            <h1>ODIN</h1>
+        </div>
+    </div>
+    
+    <div id="right-container">
+            <div id="form-container">
+                <form action="">
+                    <div class="form-group">
+                        <p>First Name</p>
+                        <input type="text" placeholder="Username" minlength="2" maxlength="30" readonly>
+                    </div>
+
+                    <div class="form-group">
+                        <p>Email</p>
+                        <input type="email" placeholder="Email" pattern= "[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$" required>
+                    </div>
+
+
+
+                    <div class="form-group">
+                        <p>Last Name</p>
+                        <input type="text" placeholder="Last Name" minlength="2" maxlength="20" required>
+                    </div>
+
+                    <div class="form-group">
+                        <p>Phone Number</p>
+                        <input type="text" placeholder="Phone Number" pattern="^(09)\d{9}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <p>Password</p>
+                        <input type="password" placeholder="Password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters"
+                        
+                        required>
+                    </div>
+
+                    <div class="form-group">
+                        <p>Confirm Password</p>
+                        <input type="password" placeholder="Confirm Password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters" 
+                        required>
+                    </div>
+
+
+                </form>
+                </div>
+
+                
+        
+            <button id="submit-account" type="submit">Register</button>
+            <p id = "have-account">Already have an account?
+                <a href="login.html">Log in</a>
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
