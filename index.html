@@ -8,63 +8,203 @@
 </head>
 <body>
     <div id="left-container">
-        <div id="logo-container">
-            <img src="assets/odin-lined.png" alt="Logo" id="logo-image">
-            <h1>ODIN</h1>
-        </div>
+        <!--Sidebar-->
+        <div class="sidebar">
+            <h2>Admin Dashboard</h2>
+            <ul class="nav-links" style="list-style-type:none;">
+                <li>
+                    <img src="assets/home.svg" alt="Home Icon" width="25" height="25" class="filter-green">
+                    <a href="#">Home</a>
+                    
+                </li>
+                <li>
+                    <img src="assets/card-account-details-outline.svg" alt="Profile Icon" width="25" height="25" class="filter-green">
+                    <a href="#">Profile</a>
+                </li>
+                <li>
+                    <img src="assets/message-reply.svg" alt="Reports Icon" width="25" height="25" class="filter-green">
+                    <a href="#">Messages</a>
+                </li>
+                <li>
+                    <img src="assets/clock-time-three.svg" alt="Reports Icon" width="25" height="25" class="filter-green">
+                    <a href="#">History</a>
+                </li>
+                <li>
+                    <img src="assets/account-group.svg" alt="Users Icon" width="25" height="25" class="filter-green">
+                    <a href="#">Communities</a>
+                </li>
+
+                <br><br>
+                <li>
+                    <img src="assets/cog.svg" alt="Settings Icon" width="25" height="25" class="filter-green">
+                    <a href="#">Settings</a>
+                </li>
+                <li>
+                    <img src="assets/help-box.svg" alt="Reports Icon" width="25" height="25" class="filter-green">
+                    <a href="#">Support</a>
+                </li>
+                <li>
+                    <img src="assets/shield-check.svg" alt="Privacy Icon" width="25" height="25" class="filter-green">
+                    <a href="#">Privacy</a>
+                </li>
+            </ul>
+            </div>
     </div>
-    
-    <div id="right-container">
-            <div id="form-container">
-                <form action="">
-                    <div class="form-group">
-                        <p>First Name</p>
-                        <input type="text" placeholder="Username" minlength="2" maxlength="30" readonly>
-                    </div>
+     <div id="right-container">
+        <nav class="navbar">
+            <!-- 2x2 flex box -->
+            <!-- Search bar -->
+            <div class="search-bar">
+                <button>Search</button>
+                <input type="text" placeholder="Search...">
+            </div>
+            <!-- Profile Icon -->
+            <div class="extra">
+                <img src="assets/bell-ring-outline.svg" alt="Notify Icon" width="40" height="40">
+                <h2>Earl Tan</h2>
+            </div>
+            <!-- Second row, Account name-->
+            <div class="account">
+                <h1>Earl Tan</h1>
+            </div>
+            <!-- Butotns -->
+            <div class="nav-buttons">
+                <button class="nav-button">Dashboard</button>
+                <button class="nav-button">Dashboard</button>
+                <button class="nav-button">Dashboard</button>
+            </div>
+        </nav>
 
-                    <div class="form-group">
-                        <p>Email</p>
-                        <input type="email" placeholder="Email" pattern= "[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$" required>
-                    </div>
-
-
-
-                    <div class="form-group">
-                        <p>Last Name</p>
-                        <input type="text" placeholder="Last Name" minlength="2" maxlength="20" required>
-                    </div>
-
-                    <div class="form-group">
-                        <p>Phone Number</p>
-                        <input type="text" placeholder="Phone Number" pattern="^(09)\d{9}" required>
-                    </div>
-
-                    <div class="form-group">
-                        <p>Password</p>
-                        <input type="password" placeholder="Password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters"
-                        
-                        required>
-                    </div>
-
-                    <div class="form-group">
-                        <p>Confirm Password</p>
-                        <input type="password" placeholder="Confirm Password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters" 
-                        required>
-                    </div>
-
-
-                </form>
+        <div class = "content-area">
+            <!-- Main content goes here -->
+            
+            <!-- Your Upcoming Events -->
+            <div class="grid" id="upcoming-events">
+                <h2>Your Upcoming Events</h2>
+                <!-- Event Cards-->
+                <div class="event-card">
+                    <h3>Event 1</h3>
+                    <p>Date: 2024-07-01</p>
                 </div>
+                <div class="event-card">
+                    <h3>Event 2</h3>
+                    <p>Date: 2024-07-15</p>
+                </div>
+                <div class="event-card">
+                    <h3>Event 3</h3>
+                    <p>Date: 2024-08-01</p>
+                </div>
+                <div class="event-card">
+                    <h3>Event 1</h3>
+                    <p>Date: 2024-07-01</p>
+                </div>
+                <div class="event-card">
+                    <h3>Event 2</h3>
+                    <p>Date: 2024-07-15</p>
+                </div>
+                <div class="event-card">
+                    <h3>Event 3</h3>
+                    <p>Date: 2024-08-01</p>
+                </div>
+                <div class="event-card">
+                    <h3>Event 3</h3>
+                    <p>Date: 2024-08-01</p>
+                </div>
+            </div>
+            <!-- Friend List -->
+            <div class="grid" id="friend-list">
+                <h2>Friend List</h2>
+                <ul id="friend-box">
+                    <li>
+                        <img src="assets/friend1.png" alt="Friend 1" width="50" height="50">
+                        <span>Friend 1</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend2.png" alt="Friend 2" width="50" height="50">
+                        <span>Friend 2</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend3.png" alt="Friend 3" width="50" height="50">
+                        <span>Friend 3</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend4.png" alt="Friend 4" width="50" height="50">
+                        <span>Friend 4</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend4.png" alt="Friend 4" width="50" height="50">
+                        <span>Friend 4</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend4.png" alt="Friend 4" width="50" height="50">
+                        <span>Friend 4</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend4.png" alt="Friend 4" width="50" height="50">
+                        <span>Friend 4</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend4.png" alt="Friend 4" width="50" height="50">
+                        <span>Friend 4</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend4.png" alt="Friend 4" width="50" height="50">
+                        <span>Friend 4</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend4.png" alt="Friend 4" width="50" height="50">
+                        <span>Friend 4</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend4.png" alt="Friend 4" width="50" height="50">
+                        <span>Friend 4</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend4.png" alt="Friend 4" width="50" height="50">
+                        <span>Friend 4</span>
+                    </li>
+                    <li>
+                        <img src="assets/friend4.png" alt="Friend 4" width="50" height="50">
+                        <span>Friend 4</span>
+                    </li>
 
-                
-        
-            <button id="submit-account" type="submit">Register</button>
-            <p id = "have-account">Already have an account?
-                <a href="login.html">Log in</a>
-            </p>
+                </ul>
+            </div>
+            <!-- Announcements -->
+            <div class="grid" id="announcements">
+                <h2>Announcements</h2>
+                <ul id="announcement-box">
+                    <li>
+                        <span>Announcement 1</span>
+                        <p>Details about announcement 1.</p>
+                    </li>
+                    <li>
+                        <span>Announcement 1</span>
+                        <p>Details about announcement 1.</p>
+                    </li>
+                    <li>
+                        <span>Announcement 1</span>
+                        <p>Details about announcement 1.</p>
+                    </li>
+                    <li>
+                        <span>Announcement 1</span>
+                        <p>Details about announcement 1.</p>
+                    </li>
+                    <li>
+                        <span>Announcement 1</span>
+                        <p>Details about announcement 1.</p>
+                    </li>
+                    <li>
+                        <span>Announcement 1</span>
+                        <p>Details about announcement 1.</p>
+                    </li>
+
+                </ul>
+            </div>
         </div>
+        
+    </div>   
 
-    </div>
 
 </body>
 </html>
